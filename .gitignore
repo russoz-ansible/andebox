@@ -43,3 +43,4 @@ junit.xml
 .devcontainer/devcontainer-lock.json
 .repowise
 .claude
+.github/copilot-instructions.md
