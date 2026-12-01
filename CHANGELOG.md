@@ -1,6 +1,25 @@
 # CHANGELOG
 
 
+## v2.3.3 (2026-12-01)
+
+### Bug Fixes
+
+- **deps**: Bump the python-dependencies group with 4 updates
+  ([`40111f2`](https://github.com/russoz-ansible/andebox/commit/40111f264ceabbe97539b1984181d586cc2cdbe9))
+
+### Chores
+
+- **github**: Remove Copilot instructions file
+  ([`ca9b4bf`](https://github.com/russoz-ansible/andebox/commit/ca9b4bfbdf9dc7efe427c170983446baefeb3448))
+
+- **gitignore**: Ignore repowise index and local Claude files
+  ([`ce23d2e`](https://github.com/russoz-ansible/andebox/commit/ce23d2e9d5a6c300fb4c35cf9ada3edf76fa22a3))
+
+- **gitignore**: Ignore repowise-generated Copilot instructions
+  ([`d2eb6f6`](https://github.com/russoz-ansible/andebox/commit/d2eb6f6701b5220029709431a19d923767a63cd8))
+
+
 ## v2.3.2 (2026-11-24)
 
 ### Bug Fixes
