@@ -1,6 +1,17 @@
 # CHANGELOG
 
 
+## v2.3.4 (2026-12-08)
+
+### Bug Fixes
+
+- **deps**: Bump filelock from 4.2.4 to 4.3.0
+  ([`917f48c`](https://github.com/russoz-ansible/andebox/commit/917f48cc42579e6d651f7f32bb6d531588f987cf))
+
+- **deps**: Bump the python-dependencies group with 4 updates
+  ([`7315cdc`](https://github.com/russoz-ansible/andebox/commit/7315cdc2e6142217df4b9ef90faba23eedf24eec))
+
+
 ## v2.3.3 (2026-12-01)
 
 ### Bug Fixes

@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "andebox"
-version = "2.3.3"
+version = "2.3.4"
 description = "Ansible Developers Box"
 authors = ["Alexei Znamensky <russoz@gmail.com>"]
 license = "MIT"
