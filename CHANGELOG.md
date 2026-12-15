@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v2.3.5 (2026-12-15)
+
+### Bug Fixes
+
+- **deps**: Bump tox
+  ([`43f2d5e`](https://github.com/russoz-ansible/andebox/commit/43f2d5e704403433d49e9e019224eab74e683984))
+
+
 ## v2.3.4 (2026-12-08)
 
 ### Bug Fixes
