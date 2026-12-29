@@ -1,6 +1,14 @@
 # CHANGELOG
 
 
+## v2.3.7 (2026-12-29)
+
+### Bug Fixes
+
+- **deps**: Bump the python-dependencies group with 5 updates
+  ([`9e9f944`](https://github.com/russoz-ansible/andebox/commit/9e9f94428ed38ef035e2840fe0f079072b89e8b8))
+
+
 ## v2.3.6 (2026-12-22)
 
 ### Bug Fixes
