@@ -378,14 +378,14 @@ typing = ["click (<8.2.0)", "mypy", "pyre-check (>=0.9.17,<0.9.23)", "types-aiof
 
 [[package]]
 name = "antsibull-docs"
-version = "2.29.2"
+version = "2.30.0"
 description = "Tools for building Ansible documentation"
 optional = false
 python-versions = ">=3.9"
 groups = ["main"]
 files = [
-    {file = "antsibull_docs-2.29.2-py3-none-any.whl", hash = "sha256:d8deac4d744bc6b925ab0807d042dacc9881bba5c0fe4e3dff30bf8bb58ec2a7"},
-    {file = "antsibull_docs-2.29.2.tar.gz", hash = "sha256:c580fba3354591e4fbf7b68ca4f6871eea30554aa02f839ad9d27bdb1e23f1e3"},
+    {file = "antsibull_docs-2.30.0-py3-none-any.whl", hash = "sha256:12723fea560cc9f09bde5fe4f4ad15525ab2a777097f7eb3500f5d6b4c571d99"},
+    {file = "antsibull_docs-2.30.0.tar.gz", hash = "sha256:174e2ea2d22528ab62e43b2b03ac631e497c0de5d5d96ba023932646e01b678d"},
 ]
 
 [package.dependencies]
@@ -406,14 +406,6 @@ pyyaml = "*"
 rstcheck = ">=3.0.0,<7.0.0"
 semantic-version = "*"
 sphinx = "*"
-
-[package.extras]
-codeqa = ["flake8 (>=3.8.0)", "pylint (>=2.17.2)", "reuse"]
-coverage = ["coverage[toml]"]
-dev = ["ansible-core (>=2.14.0)", "asynctest", "black (>=24)", "cryptography", "flake8 (>=3.8.0)", "isort", "mypy", "nox", "pylint (>=2.17.2)", "pytest", "pytest-asyncio (>=0.12)", "pytest-cov", "pytest-error-for-skips", "reuse", "types-aiofiles", "types-docutils", "types-html5lib", "types-pyyaml"]
-formatters = ["black (>=24)", "isort"]
-test = ["ansible-core (>=2.14.0)", "asynctest", "cryptography", "pytest", "pytest-asyncio (>=0.12)", "pytest-cov", "pytest-error-for-skips"]
-typing = ["mypy", "pytest", "types-aiofiles", "types-docutils", "types-html5lib", "types-pyyaml"]
 
 [[package]]
 name = "antsibull-docs-loader"
@@ -2216,14 +2208,14 @@ certifi = ["certifi"]
 
 [[package]]
 name = "nox"
-version = "2026.10.20"
+version = "2026.12.24"
 description = "Flexible test automation."
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "nox-2026.10.20-py3-none-any.whl", hash = "sha256:7aff12bb01471f5b087ada34cf0dbe452b02d840593f2e2afecc4bf6e6d6cd3f"},
-    {file = "nox-2026.10.20.tar.gz", hash = "sha256:5da57c009c3dfdd762c068d9079b17966ec967a9eb02cd8ebcf016a946eaf67f"},
+    {file = "nox-2026.12.24-py3-none-any.whl", hash = "sha256:83f3ae4d2b0df02dd15a6c58a5cf205b9ec5a4fd5bb481e48b3e862ba5a9e4ae"},
+    {file = "nox-2026.12.24.tar.gz", hash = "sha256:814d2dd34c989368ceceaf27d08674e341dbbc5bfdc0835a8b782e51692749ef"},
 ]
 
 [package.dependencies]
@@ -2232,9 +2224,9 @@ attrs = ">=24.1"
 colorlog = ">=6.6,<7"
 dependency-groups = ">=1.1"
 humanize = ">=4"
-packaging = ">=22"
+packaging = ">=26.1"
 platformdirs = ">=2"
-python-discovery = ">=1"
+python-discovery = ">=1.1"
 virtualenv = [
     {version = ">=20.15", markers = "python_version < \"3.15\""},
     {version = ">=21", markers = "python_version >= \"3.15\""},
@@ -3610,14 +3602,14 @@ six = "*"
 
 [[package]]
 name = "typer"
-version = "0.29.5"
+version = "0.30.1"
 description = "Typer, build great CLIs. Easy to code. Based on Python type hints."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "typer-0.29.5-py3-none-any.whl", hash = "sha256:4faa8363dddaf3637e17aa3c172ae6d8e036da07cf8956d405e9acaff78d737b"},
-    {file = "typer-0.29.5.tar.gz", hash = "sha256:10a9806f2b03a5579ab2ebce39c5daba9c268b61b1a3e485db040ea0e1342e68"},
+    {file = "typer-0.30.1-py3-none-any.whl", hash = "sha256:598887a1a4367d0d2ff3d94006e35a60acd410a6911c63d1df4250e70391b0bd"},
+    {file = "typer-0.30.1.tar.gz", hash = "sha256:bd3dc915be19531d07f0414cef6b93353168238b323a310b48175d1c11aaedb0"},
 ]
 
 [package.dependencies]
